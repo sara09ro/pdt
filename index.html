@@ -1,0 +1,391 @@
+<!--
+   Author: W3layouts
+   Author URL: http://w3layouts.com
+-->
+<!doctype html>
+<html lang="en">
+
+<head>
+	<!-- Required meta tags -->
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	
+
+	<!-- Template CSS -->
+	<link rel="stylesheet" href="assets/css/style-starter.css">
+	<!---   <link href="//fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="//fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet">-->
+</head>
+
+<body id="home">
+	<section class=" w3l-header-4">
+		<!--header-->
+		<header id="site-header">
+			<div class="container">
+				<nav class="navbar navbar-expand-lg navbar-dark stroke">
+					<h1><a class="navbar-brand" href="index.html">
+					<img src="assets/images/logo.png" style="width: 40%; position: relative;">
+						</a></h1>
+					<!-- if logo is image enable this   
+			<a class="navbar-brand" href="#index.html">
+				<img src="image-path" alt="Your logo" title="Your logo" style="height:35px;" />
+			</a> -->
+					<button class="navbar-toggler  collapsed bg-gradient" type="button" data-toggle="collapse"
+						data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
+						aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon fa icon-expand fa-bars"></span>
+						<span class="navbar-toggler-icon fa icon-close fa-times"></span>
+
+					</button>
+
+					<div class="collapse navbar-collapse" id="navbarTogglerDemo02" style="margin-top: -2%;">
+						<ul class="navbar-nav ml-auto">
+							<li class="nav-item active">
+								<a class="nav-link" href="index.html">Inicio <span class="sr-only">(current)</span></a>
+							</li>
+							<li class="nav-item @@about__active">
+								<a class="nav-link" href="about.html">Nosotros</a>
+							</li>
+
+							<li class="nav-item @@act__active">
+								<a class="nav-link" href="act.php">Archivos</a>
+							</li>
+							
+						</ul>
+					</div>
+					<!-- toggle switch for light and dark theme 
+						<div class="mobile-position">
+							<label class="theme-selector">
+							  <input type="checkbox" id="themeToggle">
+							  <i class="gg-sun"></i>
+							  <i class="gg-moon"></i>
+							</label>
+						  </div>
+						  //toggle switch for light and dark theme -->
+				</nav>
+			</div>
+		</header>
+		<!--/header-->
+	</section>
+	<script src="assets/js/jquery-3.3.1.min.js"></script> <!-- Common jquery plugin -->
+	<!--bootstrap working-->
+	<script src="assets/js/bootstrap.min.js"></script>
+	<!--bootstrap working//-->
+	<!--/MENU-JS-->
+	<script>
+		$(window).on("scroll", function () {
+			var scroll = $(window).scrollTop();
+
+			if (scroll >= 80) {
+				$("#site-header").addClass("nav-fixed");
+			} else {
+				$("#site-header").removeClass("nav-fixed");
+			}
+		});
+
+		//Main navigation Active Class Add Remove
+		$(".navbar-toggler").on("click", function () {
+			$("header").toggleClass("active");
+		});
+		$(document).on("ready", function () {
+			if ($(window).width() > 991) {
+				$("header").removeClass("active");
+			}
+			$(window).on("resize", function () {
+				if ($(window).width() > 991) {
+					$("header").removeClass("active");
+				}
+			});
+		});
+	</script>
+	<!--//MENU-JS-->
+	<!-- disable body scroll which navbar is in active -->
+	<script>
+		$(function () {
+			$('.navbar-toggler').click(function () {
+				$('body').toggleClass('noscroll');
+			})
+		});
+	</script>
+	<!-- disable body scroll which navbar is in active -->
+	<!--theme switcher dark and light mode script-->
+	<script>
+		const bodyElement = document.querySelector('body');
+		const themeToggle = document.querySelector('#themeToggle');
+		const darkModeMql = window.matchMedia('(prefers-color-scheme: dark)');
+
+		const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : userPreference(darkModeMql);
+
+		if (currentTheme) {
+			bodyElement.classList.add(currentTheme);
+
+			if (currentTheme === 'dark') {
+				themeToggle.checked = true;
+			}
+		}
+
+		function userPreference(e) {
+			if (e.matches) {
+				bodyElement.classList.add("dark");
+				return "dark"
+			} else {
+				bodyElement.classList.remove("dark");
+				return ""
+			}
+		}
+
+		darkModeMql.addListener(userPreference);
+
+		function themeSwitcher(e) {
+			if (e.target.checked) {
+				bodyElement.classList.add('dark');
+				localStorage.setItem('theme', 'dark');
+			} else {
+				bodyElement.classList.remove('dark');
+				localStorage.setItem('theme', '');
+			}
+		}
+
+		themeToggle.addEventListener('change', themeSwitcher);
+	</script>
+	<!--theme switcher dark and light mode script//-->
+
+
+	<section class="w3l-hero-headers-9" id="home">
+		<div class="slide header11" data-selector="header11">
+			<div class="containerrr">
+				<div class="banner-text">
+					<h5 class=" ">PROYECTO DIDÁCTICO<br> DE TRANSICIÓN</h5>
+					<p class=" ">Bienvenidos a P.D.T (Proyecto didáctico de transición). En este sitio web encontraras
+						diferentes herramientas didácticas para el aprendizaje de los niños del grado transición y que
+						con la ayuda de sus padres pueden acceder a una variedad de juegos como: pintar, leer cuentos,
+						aprender los números, las vocales y figuras geométricas.</p>
+					<div>
+						<a href="inicia.php" class="btn btn-style btn-primary">Inicia Sesión</a>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="w3l-call-to-action_9" style="background-color: #fff;">
+		<div class="call-w3">
+			<div class="container">
+				<div class="booking-form-content">
+					<div class="main-titles-head ">
+						<h3 class="header-name" style="color: #000">Aprende y juega con nosotros
+						</h3>
+						<p class="tiltle-para editContent ">Este sitio web, fue creado y pensado en los estudiantes de
+							transición en un ambiente educativo y recreactivo </p>
+					</div>
+					<div class="row text-center">
+						<div class="col-lg-4 col-md-6 propClone about-line-top ">
+							<div class="area-box color-white editContent box-active">
+								<div class="icon-back"><span class="fa fa-thumbs-up"></span></div>
+
+								<h5><a  class="editContent" style="color: #000">
+										Acceso limitado</a></h5>
+								<p class="para editContent">Solo para la docente de transición de la Ciudadela las
+									Americas</p>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-6 propClone about-line-top ">
+							<div class="area-box color-white editContent">
+								<div class="icon-back"><span class="fa fa-users"></span></div>
+
+								<h5><a class="editContent" style="color: #000">
+										Docentes</a></h5>
+								<p class="para editContent">Yamilet García Gómez y Vanessa Nathaly Parada Jaimes
+								</p>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-6 propClone about-line-top">
+							<div class="area-box color-white editContent box-active">
+								<div class="icon-back"><span class="fa fa-pencil"></span></div>
+
+								<h5><a  class="editContent" style="color: #000">
+										Aprende</a></h5>
+								<p class="para editContent">Repaso de números, Figuras, Colores y Cuentos para
+									interactuar</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="w3l-specification-6" style="background-color: #9c9c9b;">
+		<div class="specification-layout editContent">
+			<div class="container">
+				<div class="grid">
+					<figure class="effect-apollo ser-bg1">
+						<figcaption>
+							<h5><a href="juegosnum/adivina.html">Números en Escena</a></h5>
+							<p class="para">Explora el fascinante mundo de los nùmeros.</p>
+						</figcaption>
+					</figure>
+					<figure class="effect-apollo ser-bg2">
+						<figcaption>
+							<h5><a href="juegosfig/figurascolor.html">MiniVerso de Figuras</a></h5>
+							<p class="para">Evoca un mundo pequeño y detallado de figuras.</p>
+						</figcaption>
+					</figure>
+					<figure class="effect-apollo ser-bg3">
+						<figcaption>
+							<h5><a href="juegocolor/juegcolo.html">Explosición de Colores</a></h5>
+							<p class="para">Una mezcla vibrante de emociones y estilos.</p>
+						</figcaption>
+					</figure>
+					<figure class="effect-apollo ser-bg4">
+						<figcaption>
+							<h5><a href="cuentos/inicio.html" >El Arcoiris de Historias</a></h5>
+							<p class="para">Cada color es una puerta a un mundo nuevo.</p>
+						</figcaption>
+					</figure>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="w3l-covers-18">
+		<div class="covers-main editContent">
+			<div class="container">
+				<div class="main-titles-head ">
+					<h3 class="header-name" style="color:#000">Misión, Visión y Objetivos
+					</h3>
+					<p class="tiltle-para editContent "></p>
+				</div>
+				<div class="gallery-image row">
+					<div class="col-lg-4 col-md-6" style="color:#000">
+						<img src="assets/images/b2.jpg" alt="product" class="img-responsive ">
+						<div class="img-box">
+							<h5 class="mb-2"><a href="about.html">Misión</a></h5>
+							<p class="para" style="color:#000">Nuestra misión es ofrecer un espacio educativo digital que fomente el
+								aprendizaje lúdico y creativo en niños y niñas de transición. A través de juegos
+								interactivos y actividades visuales, buscamos fortalecer habilidades fundamentales como
+								el reconocimiento de números, figuras y colores, promoviendo un desarrollo eficaz.</p>
+						</div>
+					</div>
+					<div class=" col-lg-4 col-md-6 top-top2" style="color:#000">
+						<img src="assets/images/b1.jpg" alt="product" class="img-responsive ">
+						<div class="img-box">
+							<h5 class="mb-2"><a href="about.html">Visión</a></h5>
+							
+							<p class="para" style="color:#000">Ser una plataforma lider en la educación temprana, reconocida por su
+								innovación y efectividad en el uso de juegos didácticos que facilitan el aprendizaje en
+								los primeros años.Queremos ser una herramienta esencial para padres, educadores y niños,
+								contribuyendo a la formación de una generación curiosa, creativa y con sólidos cimientos
+								educativos.
+								.</p>
+						</div>
+					</div>
+					<div class="col-lg-4 col-md-6 top-top" style="color:#000">
+						<img src="assets/images/b3.jpg" alt="product" class="img-responsive ">
+						<div class="img-box">
+							<h5 class="mb-2"><a href="about.html">Objetivos</a></h5>
+							
+							<p class="para" style="color:#000">º Fomentar el aprendizaje a través del juego utilzando actividades
+								interactivas que refuercen conceptos básicos con números, formas y colores.</p>
+							<br>
+							<p class="para" style="color:#000">º Promover la identificación y el reconocimiento de números y figuras
+								geometricas de mandera lúdica y visual.</p>
+							<br>
+							<p class="para" style="color:#000">º Desarrollo el ámbito de la lectura fundamentales para el proceso de
+								aprendizaje.</p>
+							<br>
+							<p class="para" style="color:#000">º Ofrecer un entorno seguro, amigable y educativo, donde los pequeños puedan
+								explorar y aprender a su propio ritmo</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		</div>
+	</section>
+
+	<section class="w3l-footer-29-main" style="background-color:#7fa7f1;">
+		<div class="footer-29 py-5 ">
+			<div class="container">
+				<div class="grid-col-4 footer-top-29">
+					<div class="footer-list-29 footer-1">
+						<h2 class="footer-title-29">Sobre Nosotros </h2>
+						<p class="para">Somos un equipo de educadores y diseñadores apasionados por la enseñanza y el
+							aprendizaje en la infancia, en el cual nos comprometemos con la creación de contenido de
+							alta calidad que sea educativo, interactivo y divertido.</p>
+						<div class="main-social-footer-29">
+							<a href="#facebook" class="facebook"><span class="fa fa-facebook"></span></a>
+							<a href="#twitter" class="twitter"><span class="fa fa-twitter"></span></a>
+							<a href="#instagram" class="instagram"><span class="fa fa-instagram"></span></a>
+							<a href="#google-plus" class="google-plus"><span class="fa fa-google-plus"></span></a>
+							<a href="#linkedin" class="linkedin"><span class="fa fa-linkedin"></span></a>
+						</div>
+					</div>
+					<div class="footer-list-29 footer-2">
+						<ul>
+							<h6 class="footer-title-29">Educación</h6>
+							<li><a href="#pages">Lenguaje de programación</a>
+								<h5><a href="#pages">by Sofia Mejia</a></h5>
+							</li>
+							<li><a href="#pages">Comprometidos con la educación</a>
+								<h5><a href="#pages">by Yamilet García</a></h5>
+							</li>
+
+						</ul>
+					</div>
+					<div class="footer-list-29 footer-3">
+						<div class="properties">
+							<h6 class="footer-title-29">Contactanos </h6>
+
+							<ul>
+								<li>
+									<p><span class="fa fa-map-marker"></span>Dirección: Calle 111 No. 79 - 77 - Barrio
+										Santander
+										Medellín - Antioquia.</p>
+								</li>
+								<li><a href="tel:+7-800-999-800"><span class="fa fa-phone"></span>Tel: 604 358 95 88 -
+										Cel: 300 418 0469</a></li>
+								<li><a href="mailto:estate-mail@support.com" class="mail"><span
+											class="fa fa-envelope-open-o"></span> ciudadelalasamericas@mail.com</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class=" bottom-copies row">
+					<p class="copy-footer-29 col-lg-8"> © 2025 Todos los derechos reservados por P.D.T (Proyecto
+						Didático de Transición)</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- move top -->
+	<button onclick="topFunction()" id="movetop" title="Go to top">
+		<span class="fa fa-level-up"></span>
+	</button>
+	<script>
+		// When the user scrolls down 20px from the top of the document, show the button
+		window.onscroll = function () {
+			scrollFunction()
+		};
+
+		function scrollFunction() {
+			if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+				document.getElementById("movetop").style.display = "block";
+			} else {
+				document.getElementById("movetop").style.display = "none";
+			}
+		}
+
+		// When the user clicks on the button, scroll to the top of the document
+		function topFunction() {
+			document.body.scrollTop = 0;
+			document.documentElement.scrollTop = 0;
+		}
+	</script>
+	<!-- /move top -->
+
+</body>
+
+</html>

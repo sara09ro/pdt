@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cuentos Clásicos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fffdf5;
+      font-family: 'Nunito', sans-serif;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      font-size: 2.5rem;
+    }
+
+    .volver {
+      background-color: #7fa7f1;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    .cuento-box {
+      display: flex;
+      background-color: #7fa7f1;
+      border-radius: 20px;
+      margin: 1.5rem 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .cuento-img {
+      width: 20%;
+      object-fit: cover;
+    }
+
+    .cuento-contenido {
+      padding: 1.5rem;
+      width: 60%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .cuento-contenido h2 {
+      color: #333;
+      margin-top: 0;
+    }
+
+    .cuento-contenido p {
+      color: #333;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .expandible {
+      max-height: 70px;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .expandible.abierto {
+      max-height: 1000px;
+    }
+
+    .btn-ver {
+      background-color: transparent;
+      border: none;
+      color: #cc6600;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 0.5rem;
+    }
+
+    audio {
+      margin-top: 1rem;
+      width: 100%;
+    }
+
+    @media screen and (max-width: 768px) {
+      .cuento-box {
+        flex-direction: column;
+      }
+
+      .cuento-img,
+      .cuento-contenido {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="inicio.html" class="volver">← Volver al inicio</a>
+  <h1>fabulas</h1>
+
+  <div class="cuento-box">
+    <img class="cuento-img" src="imagen/pastorcito.jpg" alt="La caja de Pandora">
+    <div class="cuento-contenido">
+      <h2>El pastorcito mentiroso</h2>
+      <p class="expandible" id="texto-ricitos">
+       Había una vez un pastorcito que cuidaba su rebaño en la cima de la colina.
+        Él se encontraba muy aburrido y para divertirse se le ocurrió hacerles una broma a los aldeanos...
+      </p>
+      <audio controls>
+        <source src="audios/pastorcito.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <div class="cuento-box">
+    <img class="cuento-img" src="imagen/simon.jpg" alt="El hombre Caiman">
+    <div class="cuento-contenido">
+      <h2>Simòn el bobito</h2>
+      <p class="expandible" id="texto-cerditos">
+        Simón el bobito llamó al pastelero: ¡a ver los pasteles, los quiero probar!-Sí, repuso el otro, pero antes yo quiero
+ver ese cuartillo con que has de <pagar class=""></pagar>
+      </p>
+      <audio controls>
+        <source src="audios/simon.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <script>
+    function toggleTexto(id, boton) {
+      const texto = document.getElementById(id);
+      texto.classList.toggle("abierto");
+      boton.textContent = texto.classList.contains("abierto") ? "Ver menos" : "Ver más";
+    }
+  </script>
+
+</body>
+
+</html>

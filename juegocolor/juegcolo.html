@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aventura de Colores</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(to bottom right, #fff7e6, #e6faff);
+    text-align: center;
+    color: #333;
+  }
+
+  /* === Barra de navegación (igual que en Números Mágicos) === */
+  .banner {
+    background: linear-gradient(90deg,#7fa7f1, #7fa7f1);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    color: #000;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;´
+    font-family: Arial;
+  }
+
+  .nav-links a:hover {
+    background: rgba(7, 7, 7, 0.2);
+    transform: translateY(-2px);
+  }
+
+  /* === Contenido de los juegos === */
+  h1 {
+    margin: 20px 0;
+    color: #0077b6;
+    text-shadow: 2px 2px #caf0f8;
+  }
+  p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  .contenedor-juegos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin: 30px 0 60px 0;
+  }
+  .juego {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+  }
+  .juego h2 {
+    color: #0077b6;
+    margin-bottom: 10px;
+  }
+  iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <div class="banner">
+    <div class="logo">🎨 Aventura de Colores</div>
+    <div class="nav-links">
+      <a href="../index.html" style="font-family: Arial;">Inicio</a>
+      <a href="../about.html" style="font-family: Arial;">Nosotros</a>
+    <a class="nav-link" href="../act.php" style="font-family: Arial;">Archivos</a></li>
+    </div>
+  </div>
+
+  <div class="contenedor-juegos">
+    <div class="juego">
+      <h2>Juego de selección</h2>
+      <iframe src="https://view.genially.com/671934274a99af39b5788782/interactive-content-juego-aprendo-los-colores" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Los colores</h2>
+      <iframe src="https://view.genially.com/63e3cf07bd805f0014146636/interactive-content-colores-infantil-2-3-anos" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Desafío de colores</h2>
+      <iframe src="https://view.genially.com/68f29e3f532d1fe72f190964/interactive-content-desafio-de-colores" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Botones del mismo color</h2>
+      <iframe src="https://view.genially.com/610d5a8c2ac9b70dad1eb315/interactive-content-botones-de-colores" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Juego del Color Morado</h2>
+      <iframe src="https://view.genial.ly/BBBBBBBBBBBB" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>

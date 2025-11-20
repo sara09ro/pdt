@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aventura de Colores</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom right, #fff7e6, #e6faff);
+    text-align: center;
+    color: #333;
+  }
+
+  /* === Barra de navegación (igual que en Números Mágicos) === */
+  .banner {
+    background: linear-gradient(90deg,#7fa7f1, #7fa7f1);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    color: #000;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    background: rgba(7, 7, 7, 0.2);
+    transform: translateY(-2px);
+  }
+
+  /* === Contenido de los juegos === */
+  h1 {
+    margin: 20px 0;
+    color: #0077b6;
+    text-shadow: 2px 2px #caf0f8;
+  }
+  p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  .contenedor-juegos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin: 30px 0 60px 0;
+  }
+  .juego {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+  }
+  .juego h2 {
+    color: #0077b6;
+    margin-bottom: 10px;
+  }
+  iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <div class="banner">
+    <div class="logo">🎨 Aventura de figuras</div>
+    <div class="nav-links">
+      <a href="../index.html">Inicio</a>
+      <a href="../about.html">Nosotros</a>
+     <a class="nav-link" href="../act.php">Archivos</a></li>
+    </div>
+  </div>
+
+  <div class="contenedor-juegos">
+    <div class="juego">
+      <h2>Juego de selección</h2>
+      <iframe src="https://view.genially.com/611bca5b0b994b0dcd09f059/interactive-content-clasificando-figuras-geometricas" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Las figuras</h2>
+      <iframe src="https://view.genially.com/68f64f446fc3517b60a6f799/interactive-content-jugando-con-las-formas" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Desafío de figuras</h2>
+      <iframe src=https://view.genially.com/5ea19f196489ab0dc21a4bdb/learning-experience-challenges-formas-geometricas-con-rombo" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Juego de figuras</h2>
+      <iframe src="https://view.genially.com/646542a62bf773001908351a/interactive-content-juego-de-formas-geometricas-el-pirata-geometrico" allowfullscreen></iframe>
+    </div>
+
+    <div class="juego">
+      <h2>Juego figuras</h2>
+      <iframe src="https://view.genially.com/5f0b4d883d5a6d0d6f174c0d/interactive-content-seriaciones" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
